@@ -1,5 +1,5 @@
 # facial-recognition-task
- My teammate Mostafa Ahmed and I built a Siamese Neural Network for face verification and recognition, it was built with TensorFlow/Keras using transfer learning (MobileNetV2). Trained with contrastive loss to learn facial similarity from very small datasets, and capable of identifying known faces or flagging unknown ones
+ A Siamese Neural Network built for face verification and recognition, it was built with TensorFlow/Keras using transfer learning (MobileNetV2). Trained with contrastive loss to learn facial similarity from very small datasets, and capable of identifying known faces or flagging unknown ones
 
 ## How It Works
 
